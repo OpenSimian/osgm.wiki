@@ -7,9 +7,10 @@ The primary goal of this project is to provide OpenSimulator grid administrators
 Opensimian Grid manager  is based on  MGM version 2  written in the GO language and designed to simplify the creation and management of Linux virtual machines configured to provide the basic services required by an OpenSimulator grid.
 
 Opensimian Grid Manager currently requires the following freely available software.
-* Ubuntu Server (LTS and current versions)
-* Vagrant ( [www.vagrantup](https://www.vagrantup.com/) )
+* Ubuntu Server (LTS and current versions) ( [www.ubuntu](https://www.ubuntu.com/) )
 * VirtualBox ( [www.virtualbox](https://www.virtualbox.org/) )
+* Vagrant ( [www.vagrantup](https://www.vagrantup.com/) )
+
 
 ## MOSES MGM 
 
