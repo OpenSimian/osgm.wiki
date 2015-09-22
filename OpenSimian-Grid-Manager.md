@@ -1,6 +1,6 @@
 ## Overview
 
-OpenSimian Grid Manager is designed to simplify the creation and management of virtual servers configured to provide the framework of basic services required by an OpenSimulator grid. It provides a web based management front end to support the following administrative activities:
+OpenSimian Grid Manager is designed to simplify the creation and management of virtual servers configured to provide the services framework required by an OpenSimulator grid. It provides a web based front end to manage the following administrative activities:
 * Estate creation and management
 * Group Creation and management
 * Region Creation and management
