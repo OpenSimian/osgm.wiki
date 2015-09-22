@@ -14,8 +14,8 @@ Opensimian Grid Manager currently requires the following freely available softwa
 * Vagrant ( [www.vagrantup](https://www.vagrantup.com/) )
 * Nodejs/npm  ( [www.nodejs](https://nodejs.org/) )
 * Bower   ( [www.bower](http://bower.io/) )
-* Grunt   ( [www.nodejs](https://nodejs.org/) )
-* Yeoman   ( [www.nodejs](https://nodejs.org/) )
+* Grunt   ( [www.grunt](http://gruntjs.com/) )
+* Yeoman   ( [www.yeoman](http://yeoman.io/) )
 
 
 
